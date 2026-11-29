@@ -84,18 +84,19 @@ SERVICES = [
     dict(key="residential", page="residential-electrician.html", title="Residential", article="a",
          card="From a dead outlet to a whole new house. Clean work, fair prices, and we sweep up before we leave.",
          items=["Panel upgrades", "New construction and remodel wiring", "Outlets, switches and dimmers",
-                "Indoor and outdoor lighting", "Ceiling fans", "Safety inspections"],
+                "Indoor and outdoor lighting", "Ceiling fans", "EV chargers", "Hot tub circuits",
+                "Safety inspections"],
          h1="Residential Electrician <span>Santa Maria, CA</span>",
          seo_title="Residential Electrician in Santa Maria, CA | Bendele Electric",
          desc="Family-owned residential electrician in Santa Maria, CA. Panel upgrades, remodel and new construction wiring, lighting, outlets and repairs. C-10 Lic. #881830. Call (805) 287-9044.",
          lede="Repairs, upgrades and new wiring for homes in Santa Maria, Orcutt and the towns around them.",
          photo="truck",
          body=["Most house calls start the same way: something stopped working, or the house needs more power than it was built with. We find the cause, explain it in plain words, and give you a price before we start.",
-               "We wire new homes and remodels, replace worn-out panels, add circuits for kitchens, shops and car chargers, and fix the outlets, switches and lights that have been bothering you for a year.",
+               "We wire new homes and remodels, replace worn-out panels, add circuits for kitchens, shops, car chargers and hot tubs, and fix the outlets, switches and lights that have been bothering you for a year.",
                "We treat your house the way we would want ours treated. Drop cloths go down, boots stay clean, and the work area gets swept before we leave."],
          also=["Panel and service upgrades", "New construction and remodel wiring", "Outlets, switches, dimmers and GFCI protection",
                "Indoor, outdoor and landscape lighting", "Ceiling fans", "Dedicated circuits for appliances and shops",
-               "EV charger circuits", "Troubleshooting and safety inspections"]),
+               "EV charger circuits", "Hot tub and spa circuits", "Troubleshooting and safety inspections"]),
 ]
 
 # Specific jobs people search for by name.
